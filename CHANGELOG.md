@@ -1,4 +1,14 @@
 # Changelog
+## 0.2.13
+
+### Bug Fixes 🐛
+
+- (zod) Escape Zod 3 component references by @MathurAditya724 in [#71](https://github.com/standard-community/standard-openapi/pull/71)
+
+### Internal Changes 🔧
+
+- Avoid duplicate push and pull request previews by @MathurAditya724 in [#72](https://github.com/standard-community/standard-openapi/pull/72)
+
 ## 0.2.12
 
 ### Breaking Changes 🛠
